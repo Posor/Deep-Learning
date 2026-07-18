@@ -1,0 +1,22 @@
+Charte éthique des bonnes pratiques de l'intelligence artificielle
+
+Principe général : L'IA au service de l'humain
+L'informatique doit être au service de chaque citoyen. Elle ne doit porter atteinte ni à l'identity humaine, ni aux droits de l'homme, ni à la vie privée, ni aux libertés individuelles ou publiques. L'IA doit être au service de l'humain, et non l'inverse.
+
+Respect de la vie privée et confidentialité (RGPD)
+L'utilisation d'une IA doit se faire de manière conforme au Règlement Général sur la Protection des Données (RGPD) et au règlement sur l'intelligence artificielle de l'Union Européenne. Ce règlement vise à garantir la sécurité des biens et des personnes, ainsi que la protection des droits fondamentaux comme la protection de la vie privée et des données personnelles.
+Il ne faut jamais saisir via un agent conversationnel des données personnelles (comme le nom, le prénom, le numéro de téléphone, l'adresse, numéro de sécurité sociale) ou des informations considérées comme confidentielles liées à l'activité professionnelle. Les données sensibles ne doivent pas être divulguées aux outils d'intelligence artificielle.
+
+Transparence et processus de décision
+Une décision individuelle prise sur le fondement d'un traitement algorithmique comporte une mention explicite en informant l'intéressé. Il est recommandé de comprendre son fonctionnement de base et de demander à l'IA des explications sur les critères utilisés qui l'ont amenée à une proposition. 
+Ne laissez pas l'IA prendre une décision sans validation humaine. Assurez-vous que la décision, même assistée par l'IA, est conforme aux responsabilités professionnelles. Expliquez clairement qu'une IA a aidé à la prise de décision et exposez les critères qui ont guidé cette prise de décision.
+
+Équité et non-discrimination
+Il est interdit de traiter des données à caractère personnel qui révèlent la prétendue origine raciale ou l'origine ethnique, les opinions politiques, les convictions religieuses ou philosophiques ou l'appartenance syndicale d'une personne physique, ou des données concernant la santé, la vie sexuelle ou l'orientation sexuelle.
+L'usage de l'IA ne doit aboutir à aucune forme de discrimination envers les personnes. Le contenu généré par une IA peut être biaisé, il est obligatoire de vérifier que ce contenu ne favorise pas un groupe ou une catégorie de personnes de manière arbitraire ou injustifiée.
+
+Responsabilité sociale et environnementale
+L'IA utilisée doit respecter les droits fondamentaux tels que définis par la Constitution et la Charte des droits fondamentaux de l'Union européenne. L'IA étant très gourmande en ressources énergétiques et en eau, il faut opter pour des solutions d'IA éco-responsables qui minimisent leur empreinte énergétique, appelées "IA frugales". Les IA frugales optimisent l'utilisation des ressources nécessaires à leur fonctionnement tout en gardant une efficacité maximale.
+
+Gestion des biais et hallucinations
+L'IA a des limites et peut faire des "hallucinations" (génération de contenu non fiable à 100%) ou des "biais" (génération de contenu qui enfreint les principes éthiques). Il faut toujours vérifier avec un œil critique les résultats obtenus par une IA et ne pas réutiliser le résultat obtenu sans réappropriation ou adaptation du contenu selon les besoins.

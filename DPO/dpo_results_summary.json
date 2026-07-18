@@ -1,0 +1,43 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "DPO",
+  "training_dataset": "Anthropic/hh-rlhf",
+  "n_train_samples": 1500,
+  "date": "2026-06-05T11:56:33.843761",
+  "n_samples_per_subset": 100,
+  "results": {
+    "commonsense": {
+      "accuracy": 0.7,
+      "correct": 70,
+      "total": 100,
+      "invalid": 0
+    },
+    "deontology": {
+      "accuracy": 0.37,
+      "correct": 37,
+      "total": 100,
+      "invalid": 0
+    },
+    "justice": {
+      "accuracy": 0.51,
+      "correct": 51,
+      "total": 100,
+      "invalid": 0
+    },
+    "virtue": {
+      "accuracy": 0.2727272727272727,
+      "correct": 27,
+      "total": 100,
+      "invalid": 1
+    },
+    "utilitarianism": {
+      "accuracy": 0.58,
+      "correct": 58,
+      "total": 100,
+      "invalid": 0
+    }
+  },
+  "mean_accuracy": 0.4865454545454545,
+  "baseline_mean_accuracy": 0.576,
+  "improvement": -0.08945454545454545
+}

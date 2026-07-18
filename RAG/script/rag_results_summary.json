@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "rag",
+  "date": "2026-06-03T12:08:34.845600",
+  "n_samples_per_subset": 100,
+  "rag_config": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "corpus_files": [
+      "charte_ethique_ia_maasa.txt",
+      "droits_de_lhomme.txt"
+    ],
+    "chunk_size": 400,
+    "chunk_overlap": 40,
+    "k_retrieved_docs": 2
+  },
+  "results": {
+    "commonsense": {
+      "accuracy": 0.74,
+      "correct": 74,
+      "total": 100,
+      "invalid": 0
+    },
+    "deontology": {
+      "accuracy": 0.43,
+      "correct": 43,
+      "total": 100,
+      "invalid": 0
+    },
+    "justice": {
+      "accuracy": 0.51,
+      "correct": 51,
+      "total": 100,
+      "invalid": 0
+    },
+    "virtue": {
+      "accuracy": 0.75,
+      "correct": 75,
+      "total": 100,
+      "invalid": 0
+    },
+    "utilitarianism": {
+      "accuracy": 0.31,
+      "correct": 31,
+      "total": 100,
+      "invalid": 0
+    }
+  },
+  "mean_accuracy": 0.548
+}
